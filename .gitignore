@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.swiftpm/
+WattageMonitor
+WattageMonitor.app
+AppIcon.icns
+*.xcodeproj
+xcuserdata/
