@@ -27,7 +27,7 @@ Just unzip and drag `WattageMonitor.app` to your Applications folder.
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/WattageMonitor.git
+    git clone https://github.com/GitAashishG/WattageMonitor.git
     cd WattageMonitor
     ```
 
